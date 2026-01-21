@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2025-09-18">
+<meta name="dcterms.date" content="2026-01-21">
 
-<title>Hello Quarto – Filipe Fiedler</title>
+<title>Why Econ Researchers Should Care About the Cloud – Filipe Fiedler</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -275,6 +275,10 @@ window.Quarto = {
     <a class="nav-link" href="../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../posts.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -294,9 +298,11 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Hello Quarto</h1>
+<h1 class="title">Why Econ Researchers Should Care About the Cloud</h1>
   <div class="quarto-categories">
     <div class="quarto-category">research</div>
+    <div class="quarto-category">code</div>
+    <div class="quarto-category">notes</div>
   </div>
   </div>
 
@@ -308,7 +314,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">September 18, 2025</p>
+      <p class="date">January 21, 2026</p>
     </div>
   </div>
   
@@ -320,10 +326,13 @@ window.Quarto = {
 </header>
 
 
-<p>Inline math <span class="math inline">\(a^2 + b^2 = c^2\)</span>.</p>
-<p><span class="math display">\[
-\int_0^1 x^2\,dx = \tfrac{1}{3}.
-\]</span></p>
+<p>Researchers often merge, clean, transform, and analyze data locally. That works well when only one or two coauthors handle the data and the computational requirements are modest. As projects grow in scope, however, knowing how to use cloud infrastructure becomes a meaningful comparative advantage.</p>
+<p>In this article, I describe typical use cases for cloud-based data pipelines in academic research.</p>
+<p>Cloud services let you <strong>scale compute, memory (RAM), and storage</strong> on demand. They become especially useful when you need to: 1. Store very large datasets (e.g., terabytes) 2. Run heavy transformations (joins, feature engineering) or model estimation on data that does not fit comfortably in local RAM. 3. Execute numerical algorithms that benefit from parallelization or high-performance hardware</p>
+<p>Even if your current projects do not require that scale, the cloud can still help in collaborations by <strong>standardizing the research environment</strong>. Instead of debugging differences across operating systems or package versions, coauthors can run the same containerized setup and reproduce the same results, which is useful both for internal replication and for producing clean replication packages.</p>
+<p>Another important use case is <strong>building new datasets</strong> from real-time sources. Some services do not provide historical data for free, so constructing a panel dataset requires scraping and storing observations at regular intervals for weeks or months, something that is much easier to run reliably in the cloud.</p>
+<p>For example, suppose you want to study how the elasticity of substitution between commuting by bus and by train (with respect to travel time) changes on rainy days. Ideally, you would collect high-frequency panel data on usage and travel times for buses and metro lines. Apps such as Transit provide real-time vehicle locations and service information; scraping these data consistently over a couple of months could generate the dataset needed to answer the question.</p>
+<p>The main drawback is the learning curve. Fortunately, you can get started without learning everything at once. A practical first step is using Docker and GitHub Codespaces, which lets coauthors work in the same environment while you keep using VS Code. If your project later needs more storage or computing power, you can expand to full cloud platforms such as AWS or Google Cloud. If you would like, I am happy to suggest a minimal setup and learning path tailored to your use case.</p>
 
 
 
