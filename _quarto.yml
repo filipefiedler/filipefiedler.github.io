@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Filipe Fiedler"
+  site-url: https://filipefiedler.com
   navbar:
     left:
       - href: index.qmd
@@ -25,5 +26,6 @@ format:
 
 resources:
   - "assets/**"
+  - CNAME
 
 
