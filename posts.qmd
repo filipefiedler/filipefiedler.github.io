@@ -1,0 +1,15 @@
+---
+title: "Blog"
+listing:
+  contents: "posts/*.qmd"
+  sort: "date desc"
+  type: table
+  fields: [date, title]
+  field-display-names:
+    date: "Date"
+    title: "Post"
+  exclude: 
+    path: "posts/2025-09-18-hello.qmd"
+---
+
+Posts on research, notes, and code.

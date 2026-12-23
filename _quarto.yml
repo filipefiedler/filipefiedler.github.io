@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Filipe Fiedler"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: posts.qmd
+        text: Blog
+      # - teaching.qmd
+  search: false
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: assets/styles.css
+    toc: false
+    code-copy: true
+    math: mathjax
+
+resources:
+  - "assets/**"
+
+

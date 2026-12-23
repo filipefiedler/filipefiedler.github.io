@@ -1,0 +1,8 @@
+---
+title: "Teaching"
+---
+
+### Econ 103, Fall 25
+#### Week 1
+- Review of estimators, CLT and hypothesis tests: [Notes](assets/2025_F_econ103/week1/week1.pdf)
+- Solutions to Empirical Exercises: [q1.R](assets/2025_F_econ103/week1/q1.R), [q2.R](assets/2025_F_econ103/week1/q2.R), [q3.R](assets/2025_F_econ103/week1/q3.R), [q4.R](assets/2025_F_econ103/week1/q4.R)

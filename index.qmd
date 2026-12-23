@@ -1,0 +1,28 @@
+<!-- ---
+title: "Welcome"
+--- -->
+
+<div class="hero">
+
+# Filipe Fiedler
+
+<img src="assets/filipe_fiedler_squared.png" alt="Portrait" class="portrait">
+
+**PhD Student — UCLA, Department of Economics**  
+
+[CV (PDF)](files/cv.pdf) • <a href="mailto:filipefiedler@ucla.edu">Email</a> • [GitHub](https://github.com/filipefiedler)
+
+</div>
+
+---
+
+## Work in Progress
+- _Zoning Relief Shocks and Local Housing Markets_
+- <a href="https://drive.google.com/file/d/1rqtg0PYF5KsC3Y14En1QJ18UaDr6___I/view"><i>Voting Restrictions, Education and Poverty</i></a>, with Pedro Cavalcanti, Tiago Cavalcanti, Cezar Santos and Luciene Pereira
+- _Precautionary On-the-Job Search_, with Daniel Haanwinckel and Anthony Papac
+
+## Other Publications
+- <i> Education in Brazil (1985--2020) </i>, with Thomas Kang, forthcoming book chapter in <i>Entre Crises: política econômica no Brasil da Nova República</i>, edited by Leonardo Weller and Fernando Limongi
+
+<!-- ## Other Publications
+- Education with Kang -->
